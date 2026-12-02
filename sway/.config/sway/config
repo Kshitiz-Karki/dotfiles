@@ -438,7 +438,7 @@ font pango:JetBrainsMono 14
 # Clipboard history
 # exec wl-paste --watch cliphist store
 
-# exec noctalia
+exec noctalia
 
 # set $ipc noctalia msg
 # bindsym $mod+space exec $ipc panel-toggle launcher
