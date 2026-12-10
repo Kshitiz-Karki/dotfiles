@@ -63,6 +63,5 @@ upgrade = false
 # "Custom command using interactive shell (unix)" = "-i vim_upgrade"
 # added below by me
 # "Check binaries version" = "~/Documents/linops/scripts/check-version.py"
-# "anki upgrade" = "~/Projects/linops/packages/anki.sh"
 # "exercism upgrade" = "exercism upgrade"
-
+"fresh editor update" = "fresh --cmd update"
