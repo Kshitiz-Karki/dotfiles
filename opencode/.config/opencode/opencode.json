@@ -1,0 +1,113 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "omniroute": {
+      "name": "OmniRoute",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://localhost:20128/v1",
+        "apiKey": "$OMNIROUTE_API_KEY",
+      },
+      "models": {
+        "omniroute": {
+          "name": "omniroute",
+          "reasoning": true,
+          "tool_call": false,
+          "limit": {
+            "context": 199999,
+            "output": 8191,
+            "input": 199999
+          }
+        },
+      }
+    },
+    "freellmapi": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "FreeLLMAPI",
+      "options": {
+        "baseURL": "http://localhost:3001/v1",
+        "apiKey": "freellmapi-bcc519ffd63e1794871e4e1ec3708fe1094afad3c08d253a"
+      },
+      "models": {
+        "auto": {
+          "name": "Auto (router picks the best available model)",
+          "limit": {
+            "context": 209715,
+            "output": 8192
+          }
+        },
+        "fusion": {
+          "name": "Fusion (panel of models answer in parallel, a judge synthesizes one answer)",
+          "limit": {
+            "context": 209715,
+            "output": 8192
+          }
+        },
+        "claude-opus-4-5": {
+          "name": "Opus slot (auto-routed to a free model)",
+          "limit": {
+            "context": 209715,
+            "output": 8192
+          }
+        },
+        "claude-sonnet-4-5": {
+          "name": "Sonnet slot (auto-routed to a free model)",
+          "limit": {
+            "context": 209715,
+            "output": 8192
+          }
+        },
+        "claude-haiku-4-5": {
+          "name": "Haiku slot (auto-routed to a free model)",
+          "limit": {
+            "context": 209715,
+            "output": 8192
+          }
+        },
+        "gemma-4-26b-a4b": {
+          "name": "Gemma 4 26B A4B",
+          "limit": {
+            "context": 209600,
+            "output": 8192
+          }
+        },
+        "nemotron-3.5-lightning": {
+          "name": "Nemotron 3.5 Lightning",
+          "limit": {
+            "context": 838860,
+            "output": 8192
+          }
+        },
+        "nemotron-3.5-super-vl": {
+          "name": "Nemotron 3.5 Super VL",
+          "limit": {
+            "context": 800000,
+            "output": 8192
+          }
+        },
+        "lfm3-1.7b": {
+          "name": "LFM3 1.7B",
+          "limit": {
+            "context": 209715,
+            "output": 8192
+          }
+        },
+        "gemma-4-31b": {
+          "name": "Gemma 4 31B",
+          "limit": {
+            "context": 209715,
+            "output": 8192
+          }
+        },
+        "nemotron-3-nano-30b-reasoning": {
+          "name": "Nemotron 3 Nano 30B Reasoning",
+          "limit": {
+            "context": 209715,
+            "output": 8192
+          }
+        }
+      }
+    }
+  },
+  "model": "freellmapi/auto"
+}

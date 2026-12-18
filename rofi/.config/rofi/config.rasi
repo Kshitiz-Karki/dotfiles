@@ -1,7 +1,7 @@
 
 configuration{
     modi: ["drun", "window", "run", "combi"];
-    icon-theme: "Papirus-Dark";
+    icon-theme: "Papirus";
     show-icons: true;
     terminal: "foot";
     drun-display-format: "{icon} {name}";
@@ -17,7 +17,7 @@ configuration{
     // display-window: "󱂬 window:";
     display-combi:  "󰕘 combi:";
     // display-filebrowser: "󰉋 filebrowser:";
-    font: "CaskaydiaMono Nerd Font 14";
+    font: "Iosevka Nerd Font 14";
     //adding vim keybindings
     // kb-row-up: "Up,Control+k";
     // kb-row-left: "Left,Control+h";
@@ -33,5 +33,5 @@ configuration{
     matching: "fuzzy";
     case-sensitive: false;
 }
-// @import "noctalia"
-@import "catppucin"
+@theme "noctalia"
+// @import "catppucin"

@@ -111,3 +111,11 @@ export PATH=~/.local/bin:~/bin:$PATH
 
 # opencode
 export PATH=/home/nkk/.opencode/bin:$PATH
+
+eval "$(/home/nkk/.local/bin/mise activate zsh)" # added by https://mise.run/zsh
+
+if [[ -r "$HOME/Documents/backup/secrets/api-keys.env" ]]; then
+    set -a
+    source "$HOME/Documents/backup/secrets/api-keys.env"
+    set +a
+fi
