@@ -119,3 +119,8 @@ if [[ -r "$HOME/Documents/backup/secrets/api-keys.env" ]]; then
     source "$HOME/Documents/backup/secrets/api-keys.env"
     set +a
 fi
+
+if command -v fastfetch >/dev/null 2>&1; then
+    print "\n"
+    fastfetch -l none -c examples/14
+fi
